@@ -1,0 +1,55 @@
+name: Actualizar Calendario Económico
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: "Forzar actualización aunque ya exista caché de hoy"
+        required: false
+        type: boolean
+        default: false
+  schedule:
+    # Ejecuciones Lun–Vie cubriendo horario EST (UTC-5) y EDT (UTC-4) para:
+    # - Carga matutina (~7:00 AM ET)
+    # - Ventanas típicas de noticias EE. UU.: 8:30, 9:45, 10:00 y 14:00 ET (+1–2 min post-publicación)
+    - cron: "0 11,12 * * 1-5"
+    - cron: "32 12,13 * * 1-5"
+    - cron: "47 13,14 * * 1-5"
+    - cron: "2 14,15 * * 1-5"
+    - cron: "2 18,19 * * 1-5"
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias ligeras
+        run: pip install requests tzdata
+
+      - name: Actualizar calendario_semanal.json
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          FORCE_REFRESH: ${{ github.event.inputs.force_refresh || 'false' }}
+        run: python update_calendar.py
+
+      - name: Guardar y publicar cambios si el feed cambió
+        run: |
+          if git diff --quiet calendario_semanal.json; then
+            echo "Sin cambios en calendario_semanal.json."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add calendario_semanal.json
+            git commit -m "chore(feed): actualizar calendario_semanal.json"
+            git push
+          fi

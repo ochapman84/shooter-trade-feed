@@ -3,8 +3,8 @@
   "source": "Investing.com",
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
-  "download_date": "2026-12-21",
-  "fetched_at": "2026-12-21T12:26:56.974799-05:00",
+  "download_date": "2026-12-22",
+  "fetched_at": "2026-12-22T11:47:32.767134-05:00",
   "raw_data": [
     {
       "date": "22/12/2026",
@@ -13,10 +13,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "CB Consumer Confidence  (Dec)",
-      "actual": null,
-      "forecast": null,
-      "previous": "103.3",
-      "retrieved_at": "2026-12-21T17:27:05.595744",
+      "actual": "92.2",
+      "forecast": "101.6",
+      "previous": "102.4",
+      "retrieved_at": "2026-12-22T16:47:37.391192",
       "data_type": "economic_calendar_event",
       "id": 562737
     },
@@ -30,7 +30,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.3%",
-      "retrieved_at": "2026-12-21T17:27:05.595897",
+      "retrieved_at": "2026-12-22T16:47:37.391292",
       "data_type": "economic_calendar_event",
       "id": 562806
     },
@@ -44,7 +44,7 @@
       "actual": null,
       "forecast": null,
       "previous": "3.3%",
-      "retrieved_at": "2026-12-21T17:27:05.595969",
+      "retrieved_at": "2026-12-22T16:47:37.391337",
       "data_type": "economic_calendar_event",
       "id": 562805
     },
@@ -58,7 +58,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.2%",
-      "retrieved_at": "2026-12-21T17:27:05.596023",
+      "retrieved_at": "2026-12-22T16:47:37.391372",
       "data_type": "economic_calendar_event",
       "id": 562813
     },
@@ -72,7 +72,7 @@
       "actual": null,
       "forecast": "4.3%",
       "previous": "4.3%",
-      "retrieved_at": "2026-12-21T17:27:05.596072",
+      "retrieved_at": "2026-12-22T16:47:37.391405",
       "data_type": "economic_calendar_event",
       "id": 562808
     },
@@ -86,7 +86,7 @@
       "actual": null,
       "forecast": null,
       "previous": "181K",
-      "retrieved_at": "2026-12-21T17:27:05.596118",
+      "retrieved_at": "2026-12-22T16:47:37.391436",
       "data_type": "economic_calendar_event",
       "id": 563638
     },
@@ -100,7 +100,7 @@
       "actual": null,
       "forecast": null,
       "previous": "701K",
-      "retrieved_at": "2026-12-21T17:27:05.596162",
+      "retrieved_at": "2026-12-22T16:47:37.391464",
       "data_type": "economic_calendar_event",
       "id": 562823
     },
@@ -114,7 +114,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-2.074M",
-      "retrieved_at": "2026-12-21T17:27:05.596203",
+      "retrieved_at": "2026-12-22T16:47:37.391491",
       "data_type": "economic_calendar_event",
       "id": 563561
     },
@@ -128,7 +128,7 @@
       "actual": null,
       "forecast": null,
       "previous": "181K",
-      "retrieved_at": "2026-12-21T17:27:05.596283",
+      "retrieved_at": "2026-12-22T16:47:37.391543",
       "data_type": "economic_calendar_event",
       "id": 563274
     }

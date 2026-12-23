@@ -4,7 +4,7 @@
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
   "download_date": "2026-12-23",
-  "fetched_at": "2026-12-23T10:02:31.447365-05:00",
+  "fetched_at": "2026-12-23T10:32:19.757583-05:00",
   "raw_data": [
     {
       "date": "22/12/2026",
@@ -16,7 +16,7 @@
       "actual": "92.2",
       "forecast": "101.6",
       "previous": "102.4",
-      "retrieved_at": "2026-12-23T15:02:38.868291",
+      "retrieved_at": "2026-12-23T15:32:24.106957",
       "data_type": "economic_calendar_event",
       "id": 562737
     },
@@ -30,7 +30,7 @@
       "actual": "0.2%",
       "forecast": "0.2%",
       "previous": "0.3%",
-      "retrieved_at": "2026-12-23T15:02:38.868427",
+      "retrieved_at": "2026-12-23T15:32:24.107037",
       "data_type": "economic_calendar_event",
       "id": 562806
     },
@@ -44,7 +44,7 @@
       "actual": "3.4%",
       "forecast": "3.4%",
       "previous": "3.3%",
-      "retrieved_at": "2026-12-23T15:02:38.868481",
+      "retrieved_at": "2026-12-23T15:32:24.107084",
       "data_type": "economic_calendar_event",
       "id": 562805
     },
@@ -58,7 +58,7 @@
       "actual": "-1.6%",
       "forecast": "-0.6%",
       "previous": "0.1%",
-      "retrieved_at": "2026-12-23T15:02:38.868533",
+      "retrieved_at": "2026-12-23T15:32:24.107123",
       "data_type": "economic_calendar_event",
       "id": 562813
     },
@@ -72,7 +72,7 @@
       "actual": "4.3%",
       "forecast": "4.3%",
       "previous": "4.3%",
-      "retrieved_at": "2026-12-23T15:02:38.868593",
+      "retrieved_at": "2026-12-23T15:32:24.107161",
       "data_type": "economic_calendar_event",
       "id": 562808
     },
@@ -86,7 +86,7 @@
       "actual": "181K",
       "forecast": "190K",
       "previous": "181K",
-      "retrieved_at": "2026-12-23T15:02:38.868634",
+      "retrieved_at": "2026-12-23T15:32:24.107201",
       "data_type": "economic_calendar_event",
       "id": 563638
     },
@@ -100,7 +100,7 @@
       "actual": "562K",
       "forecast": "655K",
       "previous": "632K",
-      "retrieved_at": "2026-12-23T15:02:38.868671",
+      "retrieved_at": "2026-12-23T15:32:24.107234",
       "data_type": "economic_calendar_event",
       "id": 562823
     },
@@ -111,24 +111,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "Crude Oil Inventories",
-      "actual": null,
+      "actual": "0.828M",
       "forecast": "-0.900M",
       "previous": "-2.074M",
-      "retrieved_at": "2026-12-23T15:02:38.868706",
-      "data_type": "economic_calendar_event",
-      "id": 563561
-    },
-    {
-      "date": "23/12/2026",
-      "time": "15:30",
-      "zone": "united states",
-      "currency": "USD",
-      "importance": "high",
-      "event": "Crude Oil Inventories",
-      "actual": null,
-      "forecast": "-0.900M",
-      "previous": "-2.074M",
-      "retrieved_at": "2026-12-23T15:02:38.868741",
+      "retrieved_at": "2026-12-23T15:32:24.107270",
       "data_type": "economic_calendar_event",
       "id": 563784
     },
@@ -142,7 +128,7 @@
       "actual": null,
       "forecast": null,
       "previous": "181K",
-      "retrieved_at": "2026-12-23T15:02:38.868813",
+      "retrieved_at": "2026-12-23T15:32:24.107344",
       "data_type": "economic_calendar_event",
       "id": 563274
     }

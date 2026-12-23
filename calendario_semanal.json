@@ -4,7 +4,7 @@
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
   "download_date": "2026-12-23",
-  "fetched_at": "2026-12-23T08:32:16.954697-05:00",
+  "fetched_at": "2026-12-23T10:02:31.447365-05:00",
   "raw_data": [
     {
       "date": "22/12/2026",
@@ -16,7 +16,7 @@
       "actual": "92.2",
       "forecast": "101.6",
       "previous": "102.4",
-      "retrieved_at": "2026-12-23T13:32:20.905523",
+      "retrieved_at": "2026-12-23T15:02:38.868291",
       "data_type": "economic_calendar_event",
       "id": 562737
     },
@@ -28,9 +28,9 @@
       "importance": "high",
       "event": "Core PCE Price Index (MoM)  (Nov)",
       "actual": "0.2%",
-      "forecast": null,
+      "forecast": "0.2%",
       "previous": "0.3%",
-      "retrieved_at": "2026-12-23T13:32:20.905604",
+      "retrieved_at": "2026-12-23T15:02:38.868427",
       "data_type": "economic_calendar_event",
       "id": 562806
     },
@@ -42,9 +42,9 @@
       "importance": "high",
       "event": "Core PCE Price Index (YoY)  (Nov)",
       "actual": "3.4%",
-      "forecast": null,
+      "forecast": "3.4%",
       "previous": "3.3%",
-      "retrieved_at": "2026-12-23T13:32:20.905651",
+      "retrieved_at": "2026-12-23T15:02:38.868481",
       "data_type": "economic_calendar_event",
       "id": 562805
     },
@@ -56,9 +56,9 @@
       "importance": "high",
       "event": "Durable Goods Orders (MoM)  (Nov)",
       "actual": "-1.6%",
-      "forecast": null,
+      "forecast": "-0.6%",
       "previous": "0.1%",
-      "retrieved_at": "2026-12-23T13:32:20.905685",
+      "retrieved_at": "2026-12-23T15:02:38.868533",
       "data_type": "economic_calendar_event",
       "id": 562813
     },
@@ -72,7 +72,7 @@
       "actual": "4.3%",
       "forecast": "4.3%",
       "previous": "4.3%",
-      "retrieved_at": "2026-12-23T13:32:20.905721",
+      "retrieved_at": "2026-12-23T15:02:38.868593",
       "data_type": "economic_calendar_event",
       "id": 562808
     },
@@ -84,9 +84,9 @@
       "importance": "high",
       "event": "Initial Jobless Claims",
       "actual": "181K",
-      "forecast": null,
+      "forecast": "190K",
       "previous": "181K",
-      "retrieved_at": "2026-12-23T13:32:20.905752",
+      "retrieved_at": "2026-12-23T15:02:38.868634",
       "data_type": "economic_calendar_event",
       "id": 563638
     },
@@ -97,10 +97,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "New Home Sales  (Nov)",
-      "actual": null,
-      "forecast": null,
-      "previous": "701K",
-      "retrieved_at": "2026-12-23T13:32:20.905779",
+      "actual": "562K",
+      "forecast": "655K",
+      "previous": "632K",
+      "retrieved_at": "2026-12-23T15:02:38.868671",
       "data_type": "economic_calendar_event",
       "id": 562823
     },
@@ -112,11 +112,25 @@
       "importance": "high",
       "event": "Crude Oil Inventories",
       "actual": null,
-      "forecast": null,
+      "forecast": "-0.900M",
       "previous": "-2.074M",
-      "retrieved_at": "2026-12-23T13:32:20.905810",
+      "retrieved_at": "2026-12-23T15:02:38.868706",
       "data_type": "economic_calendar_event",
       "id": 563561
+    },
+    {
+      "date": "23/12/2026",
+      "time": "15:30",
+      "zone": "united states",
+      "currency": "USD",
+      "importance": "high",
+      "event": "Crude Oil Inventories",
+      "actual": null,
+      "forecast": "-0.900M",
+      "previous": "-2.074M",
+      "retrieved_at": "2026-12-23T15:02:38.868741",
+      "data_type": "economic_calendar_event",
+      "id": 563784
     },
     {
       "date": "24/12/2026",
@@ -128,7 +142,7 @@
       "actual": null,
       "forecast": null,
       "previous": "181K",
-      "retrieved_at": "2026-12-23T13:32:20.905870",
+      "retrieved_at": "2026-12-23T15:02:38.868813",
       "data_type": "economic_calendar_event",
       "id": 563274
     }

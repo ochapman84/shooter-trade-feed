@@ -4,7 +4,7 @@
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
   "download_date": "2026-12-23",
-  "fetched_at": "2026-12-23T05:15:26.656699-05:00",
+  "fetched_at": "2026-12-23T08:32:16.954697-05:00",
   "raw_data": [
     {
       "date": "22/12/2026",
@@ -16,7 +16,7 @@
       "actual": "92.2",
       "forecast": "101.6",
       "previous": "102.4",
-      "retrieved_at": "2026-12-23T10:15:34.849696",
+      "retrieved_at": "2026-12-23T13:32:20.905523",
       "data_type": "economic_calendar_event",
       "id": 562737
     },
@@ -27,10 +27,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "Core PCE Price Index (MoM)  (Nov)",
-      "actual": null,
+      "actual": "0.2%",
       "forecast": null,
       "previous": "0.3%",
-      "retrieved_at": "2026-12-23T10:15:34.849767",
+      "retrieved_at": "2026-12-23T13:32:20.905604",
       "data_type": "economic_calendar_event",
       "id": 562806
     },
@@ -41,10 +41,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "Core PCE Price Index (YoY)  (Nov)",
-      "actual": null,
+      "actual": "3.4%",
       "forecast": null,
       "previous": "3.3%",
-      "retrieved_at": "2026-12-23T10:15:34.849808",
+      "retrieved_at": "2026-12-23T13:32:20.905651",
       "data_type": "economic_calendar_event",
       "id": 562805
     },
@@ -55,10 +55,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "Durable Goods Orders (MoM)  (Nov)",
-      "actual": null,
+      "actual": "-1.6%",
       "forecast": null,
-      "previous": "0.2%",
-      "retrieved_at": "2026-12-23T10:15:34.849841",
+      "previous": "0.1%",
+      "retrieved_at": "2026-12-23T13:32:20.905685",
       "data_type": "economic_calendar_event",
       "id": 562813
     },
@@ -69,10 +69,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "GDP (QoQ)  (Q3)",
-      "actual": null,
+      "actual": "4.3%",
       "forecast": "4.3%",
       "previous": "4.3%",
-      "retrieved_at": "2026-12-23T10:15:34.849873",
+      "retrieved_at": "2026-12-23T13:32:20.905721",
       "data_type": "economic_calendar_event",
       "id": 562808
     },
@@ -83,10 +83,10 @@
       "currency": "USD",
       "importance": "high",
       "event": "Initial Jobless Claims",
-      "actual": null,
+      "actual": "181K",
       "forecast": null,
       "previous": "181K",
-      "retrieved_at": "2026-12-23T10:15:34.849903",
+      "retrieved_at": "2026-12-23T13:32:20.905752",
       "data_type": "economic_calendar_event",
       "id": 563638
     },
@@ -100,7 +100,7 @@
       "actual": null,
       "forecast": null,
       "previous": "701K",
-      "retrieved_at": "2026-12-23T10:15:34.849930",
+      "retrieved_at": "2026-12-23T13:32:20.905779",
       "data_type": "economic_calendar_event",
       "id": 562823
     },
@@ -114,7 +114,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-2.074M",
-      "retrieved_at": "2026-12-23T10:15:34.849957",
+      "retrieved_at": "2026-12-23T13:32:20.905810",
       "data_type": "economic_calendar_event",
       "id": 563561
     },
@@ -128,7 +128,7 @@
       "actual": null,
       "forecast": null,
       "previous": "181K",
-      "retrieved_at": "2026-12-23T10:15:34.850010",
+      "retrieved_at": "2026-12-23T13:32:20.905870",
       "data_type": "economic_calendar_event",
       "id": 563274
     }

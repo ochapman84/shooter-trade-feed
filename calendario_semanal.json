@@ -4,7 +4,7 @@
   "week_start": "2026-12-28",
   "week_end": "2027-01-01",
   "download_date": "2026-12-30",
-  "fetched_at": "2026-12-30T14:02:18.888803-05:00",
+  "fetched_at": "2026-12-30T14:49:45.295640-05:00",
   "raw_data": [
     {
       "date": "28/12/2026",
@@ -16,7 +16,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "retrieved_at": "2026-12-30T19:02:26.214382",
+      "retrieved_at": "2026-12-30T19:49:52.555077",
       "data_type": "economic_calendar_event",
       "id": 564069
     },
@@ -30,7 +30,7 @@
       "actual": "53.9",
       "forecast": "56.2",
       "previous": "57.4",
-      "retrieved_at": "2026-12-30T19:02:26.214455",
+      "retrieved_at": "2026-12-30T19:49:52.555146",
       "data_type": "economic_calendar_event",
       "id": 563105
     },
@@ -44,7 +44,7 @@
       "actual": "4.960M",
       "forecast": "0.500M",
       "previous": "0.828M",
-      "retrieved_at": "2026-12-30T19:02:26.214495",
+      "retrieved_at": "2026-12-30T19:49:52.555185",
       "data_type": "economic_calendar_event",
       "id": 563849
     },
@@ -58,7 +58,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "retrieved_at": "2026-12-30T19:02:26.214530",
+      "retrieved_at": "2026-12-30T19:49:52.555218",
       "data_type": "economic_calendar_event",
       "id": 563953
     },
@@ -72,7 +72,7 @@
       "actual": null,
       "forecast": "188K",
       "previous": "181K",
-      "retrieved_at": "2026-12-30T19:02:26.214562",
+      "retrieved_at": "2026-12-30T19:49:52.555282",
       "data_type": "economic_calendar_event",
       "id": 563960
     }

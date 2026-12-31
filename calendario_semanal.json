@@ -3,8 +3,8 @@
   "source": "Investing.com",
   "week_start": "2026-12-28",
   "week_end": "2027-01-01",
-  "download_date": "2026-12-30",
-  "fetched_at": "2026-12-30T15:27:45.160314-05:00",
+  "download_date": "2026-12-31",
+  "fetched_at": "2026-12-31T05:15:24.862871-05:00",
   "raw_data": [
     {
       "date": "28/12/2026",
@@ -16,7 +16,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "retrieved_at": "2026-12-30T20:27:49.541726",
+      "retrieved_at": "2026-12-31T10:15:33.980324",
       "data_type": "economic_calendar_event",
       "id": 564069
     },
@@ -30,7 +30,7 @@
       "actual": "53.9",
       "forecast": "56.2",
       "previous": "57.4",
-      "retrieved_at": "2026-12-30T20:27:49.541804",
+      "retrieved_at": "2026-12-31T10:15:33.980428",
       "data_type": "economic_calendar_event",
       "id": 563105
     },
@@ -44,7 +44,7 @@
       "actual": "4.960M",
       "forecast": "0.500M",
       "previous": "0.828M",
-      "retrieved_at": "2026-12-30T20:27:49.541844",
+      "retrieved_at": "2026-12-31T10:15:33.980482",
       "data_type": "economic_calendar_event",
       "id": 563849
     },
@@ -58,7 +58,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "retrieved_at": "2026-12-30T20:27:49.541884",
+      "retrieved_at": "2026-12-31T10:15:33.980519",
       "data_type": "economic_calendar_event",
       "id": 563953
     },
@@ -72,7 +72,7 @@
       "actual": null,
       "forecast": "188K",
       "previous": "181K",
-      "retrieved_at": "2026-12-30T20:27:49.541917",
+      "retrieved_at": "2026-12-31T10:15:33.980552",
       "data_type": "economic_calendar_event",
       "id": 563960
     }
